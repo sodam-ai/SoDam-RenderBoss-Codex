@@ -1,5 +1,14 @@
 # SoDam-RenderBoss-Codex — Codex 내장 이미지판
 
+> **이 저장소는 옮겨졌습니다 (2026-12-11).** Codex판은 이제 [`sodam-ai/SoDam-RenderBoss`](https://github.com/sodam-ai/SoDam-RenderBoss)의 [`codex/`](https://github.com/sodam-ai/SoDam-RenderBoss/tree/main/codex) 폴더에서 관리합니다. 이 저장소의 커밋 기록도 함께 옮겨졌고, 이 저장소는 더 이상 갱신하지 않습니다. 새로 설치하거나 업데이트할 때는 아래 명령을 쓰세요.
+>
+> ```
+> codex plugin marketplace add https://github.com/sodam-ai/SoDam-RenderBoss.git --ref main
+> codex plugin add architectural-render-guard@architectural-render-guard
+> ```
+>
+> 이 저장소를 Codex 마켓플레이스로 등록해 두었다면 먼저 `codex plugin marketplace remove architectural-render-guard` 로 제거한 뒤 위 명령을 실행하고, 훅을 한 번 다시 승인하세요. 아래 내용은 옮기기 전의 기록입니다.
+
 > 문서 기준: 2026-09-27 · 플러그인 버전: `0.2.2+codex.20261207224351` · 프로젝트 폴더 별칭: `SoDam-RenderBoss-Codex`
 
 이 플러그인은 **Codex의 내장 이미지 생성 도구**로 건축 이미지를 새로 만들거나 기존 이미지를 편집할 때, 건물의 형태와 출입 요소를 지키도록 작업을 준비하고 결과를 점검합니다. **사용자 API 키와 Gemini는 필요하지 않습니다.** 단, Codex 로그인과 해당 작업에서 내장 이미지 생성 도구를 사용할 수 있는 권한·연결은 필요합니다. Python 명령만 실행해서 이미지를 생성하는 프로그램은 아닙니다.

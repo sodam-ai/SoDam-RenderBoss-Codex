@@ -1,5 +1,14 @@
 # SoDam-RenderBoss-Codex — Codex Built-in Image Edition
 
+> **This repository has moved (2026-12-11).** The Codex edition now lives in the [`codex/`](https://github.com/sodam-ai/SoDam-RenderBoss/tree/main/codex) folder of [`sodam-ai/SoDam-RenderBoss`](https://github.com/sodam-ai/SoDam-RenderBoss). The commit history moved with it, and this repository is no longer updated. To install or update, use:
+>
+> ```
+> codex plugin marketplace add https://github.com/sodam-ai/SoDam-RenderBoss.git --ref main
+> codex plugin add architectural-render-guard@architectural-render-guard
+> ```
+>
+> If you registered this repository as a Codex marketplace, first remove it with `codex plugin marketplace remove architectural-render-guard`, then run the commands above and approve the hook once again. Everything below is the record from before the move.
+
 > Documentation date: 2026-09-27 · Plugin version: `0.2.2+codex.20261207224351` · Project-folder nickname: `SoDam-RenderBoss-Codex`
 
 This plugin helps you create or edit architectural images with **Codex's built-in image generation tool**. It prepares instructions to preserve the building and records checks on the result. **You do not need a user API key or Gemini.** You do need to sign in to Codex and have access to its built-in image tool in the current task. Running the Python command alone does not generate an image.
